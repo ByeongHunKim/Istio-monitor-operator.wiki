@@ -23,6 +23,8 @@ operator-sdk create api --group monitoring --version v1alpha1 --kind IstioMonito
 
 go get github.com/slack-go/slack
 
+# git clone https://github.com/ByeongHunKim/Istio-monitor-operator.git
+
 make generate
 
 make install run
